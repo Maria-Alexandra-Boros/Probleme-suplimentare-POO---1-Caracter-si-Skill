@@ -2,6 +2,15 @@
 #include <cstring>
 #include <cstdio>
 
+//câmpul id trebuie sa aibă o valoare pozitivă
+int Caracter::validareId(int id)
+{
+    if(id<0)
+        id=1;
+    return id;
+}
+
+
 Caracter::Caracter(int id,const char* atribute,const char* nume, int level): id(id),atribute(nullptr),skill(new Skill(nume,level))
 {
     this->id=id;

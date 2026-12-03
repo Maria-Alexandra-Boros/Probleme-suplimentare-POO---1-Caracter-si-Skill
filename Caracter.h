@@ -10,6 +10,8 @@ class Caracter
         char *atribute;
         Skill* skill; //Caracter detine Skill care e alocat dinamic
 
+        int validareId(int id);
+
     public:
     //constructor cu parametri
         Caracter(int id,const char* atribute,const char* nume, int level);
