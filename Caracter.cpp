@@ -1,0 +1,25 @@
+#include "Caracter.h"
+#include <cstring>
+#include <cstdio>
+
+Caracter::Caracter(int id,const char* atribute,const char* nume, int level): id(id),atribute(nullptr),skill(new Skill(nume,level))
+{
+    this->id=id;
+
+    if (atribute == nullptr)
+        atribute = "";
+
+    this->atribute=new char[strlen(atribute)+1];
+    strcpy(this->atribute,atribute);
+}
+
+Caracter::Caracter(const Caracter& another): id(another.id),atribute(another.atribute),skill(new Skill(*another.skill))
+{
+    atribute = new char[strlen(another.atribute) + 1];
+    strcpy(atribute,another.atribute);
+}
+
+Caracter::~Caracter()
+{
+    delete[] atribute;
+}
