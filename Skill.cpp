@@ -23,3 +23,17 @@ Skill::~Skill()
 {
     delete[] nume;
 }
+
+Skill& Skill::operator=(const Skill& another)
+{
+    if(this != &another)
+        {
+            char* nou=new char[strlen(another.nume)+1];
+            strcpy(nou,another.nume);
+            delete[] nume;
+            nume=nou;
+            
+            level=another.level;
+        }
+        return *this;
+}

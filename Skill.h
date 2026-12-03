@@ -17,6 +17,9 @@ class Skill
         Skill(const Skill& another); 
     //destructor
         ~Skill();
+
+    ///operator=
+    Skill& operator=(const Skill& another);
 };
 
 #endif

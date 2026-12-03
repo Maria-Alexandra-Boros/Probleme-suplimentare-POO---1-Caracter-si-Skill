@@ -31,4 +31,20 @@ Caracter::Caracter(const Caracter& another): id(another.id),atribute(another.atr
 Caracter::~Caracter()
 {
     delete[] atribute;
+    delete skill;
+}
+
+Caracter& Caracter::operator=(const Caracter& another)
+{
+    if(this != &another)
+    {
+        char* nou = new char[strlen(another.atribute)+1];
+        strcpy(nou,another.atribute);
+        delete[] atribute;
+        atribute=nou;
+
+        id=another.id;
+        *skill=*another.skill;
+    }
+    return *this;
 }

@@ -19,6 +19,9 @@ class Caracter
         Caracter(const Caracter& another);
     //destructor
         ~Caracter();
+
+    //operator =
+        Caracter& operator=(const Caracter& alt);
 };
 
 #endif
