@@ -1,32 +1,22 @@
-# Exercitiul 1 
+**CERINȚĂ**
 
-Într-un joc există clasele Caracter s, i Skill. Clasa Skill cont, ine un câmp pentru nume (s, ir de caractere) s, i unul
-pentru nivel (int). Clasa Caracter cont, ine un id (int), un atribut pentru tipul caracterului (s, ir de caractere, de
-ex: wizard etc) s, i un câmp de tip Skill.
-Clasa Caracter det, ine Skillul. La s, tergerea unui caracter trebuie să se distrugă s, i Skillul acestuia.
+Într-un joc există clasele Caracter și Skill. Clasa Skill conține un câmp pentru nume (șir de caractere) și unul pentru nivel (int). Clasa Caracter conține un id (int), un atribut pentru tipul caracterului (șir de caractere, de ex: wizard etc.) și un câmp de tip Skill.
 
-Constrângeri:
-• memoria trebuie alocată dinamic
-• contructorii pentru Caracter folosesc liste liste de initializare pentru atributul de tip Skill.
-• câmpul id trebuie sa aibă o valoare pozitivă
-Cerint,e:
+Clasa Caracter deține Skillul. La ștergerea unui caracter trebuie să se distrugă și Skillul acestuia.
 
-1. Implementat, i toate metodele care, generate automat, nu ar funct, iona corect (ctor copiere, operator=,
-destructor).
+**Constrângeri:**
+- memoria trebuie alocată dinamic
+- constructorii pentru Caracter folosesc liste de inițializare pentru atributul de tip Skill
+- câmpul id trebuie să aibă o valoare pozitivă
 
-2. Creat, i 2-3 obiecte de tip Caracter cu atribute alese de voi. În crearea obiectelor utilizat, i 
-a) constructorul
-cu parametri, 
-b) constructorul de copiere, 
-c) operator=.
+**Cerințe:**
 
-3. Creat, i un vector în care stocat, i obiecte de tip Caracter. Citit, i de la tastatură sau dintr-un fis, ier datele
-pentru obiectele din vector s, i dimensiunea acestuia. Pentru citire, utilizat, i operator», implementat ca
-funct, ie friend.
+1. Implementați toate metodele care, generate automat, nu ar funcționa corect (ctor copiere, operator=, destructor).
 
-4. Implementat, i o funct, ie externă claselor, care verifică de câte ori apare în vectorul creat anterior un anumit
-Skill (dat ca parametru prin numele său). Afis,at, i numărul de aparit, ii ale acestui Skill, cât s, i datele
-Caracterelor care îl det, in. Pentru afis,area datelor Caracterelor utilizat, i operator«, implementat ca funct, ie
-friend.
+2. Creați 2-3 obiecte de tip Caracter cu atribute alese de voi. În crearea obiectelor utilizați: a) constructorul cu parametri, b) constructorul de copiere, c) operator=.
 
-5. Asigurat, i-vă că la terminarea programului memoria este eliberată corect.
+3. Creați un vector în care stocați obiecte de tip Caracter. Citiți de la tastatură sau dintr-un fișier datele pentru obiectele din vector și dimensiunea acestuia. Pentru citire, utilizați operator>>, implementat ca funcție friend.
+
+4. Implementați o funcție externă claselor, care verifică de câte ori apare în vectorul creat anterior un anumit Skill (dat ca parametru prin numele său). Afișați numărul de apariții ale acestui Skill, cât și datele Caracterelor care îl dețin. Pentru afișarea datelor Caracterelor utilizați operator<<, implementat ca funcție friend.
+
+5. Asigurați-vă că la terminarea programului memoria este eliberată corect.
