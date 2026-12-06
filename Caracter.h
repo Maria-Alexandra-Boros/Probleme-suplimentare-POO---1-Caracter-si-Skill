@@ -22,6 +22,12 @@ class Caracter
 
     //operator =
         Caracter& operator=(const Caracter& alt);
+
+    int getId() const;
+
+    const char* getAtribute() const;
+
+    const Skill& getSkill() const;
 };
 
 #endif

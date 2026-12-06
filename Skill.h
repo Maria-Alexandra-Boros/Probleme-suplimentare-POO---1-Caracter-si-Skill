@@ -20,6 +20,12 @@ class Skill
 
     ///operator=
     Skill& operator=(const Skill& another);
+
+    ///definire getter pentru afisare:
+
+    const char* getNume() const;
+
+    int getLevel() const;
 };
 
 #endif

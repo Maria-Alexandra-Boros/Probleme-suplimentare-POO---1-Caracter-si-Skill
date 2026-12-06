@@ -24,6 +24,7 @@ Skill::~Skill()
     delete[] nume;
 }
 
+//facem ca atribuirea sa functioneze prin =
 Skill& Skill::operator=(const Skill& another)
 {
     if(this != &another)
@@ -36,4 +37,14 @@ Skill& Skill::operator=(const Skill& another)
             level=another.level;
         }
         return *this;
+}
+
+const char* Skill:: getNume() const
+{
+    return nume;
+}
+
+int Skill::getLevel() const
+{
+    return level;
 }

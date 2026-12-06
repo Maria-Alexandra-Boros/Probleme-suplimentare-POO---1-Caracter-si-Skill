@@ -1,4 +1,5 @@
 #include "Caracter.h"
+#include "Skill.h"
 #include <cstring>
 #include <cstdio>
 
@@ -47,4 +48,19 @@ Caracter& Caracter::operator=(const Caracter& another)
         *skill=*another.skill;
     }
     return *this;
+}
+
+int Caracter::getId() const
+{
+    return id;
+}
+
+const char* Caracter::getAtribute() const
+{
+    return atribute;
+}
+
+const Skill& Caracter::getSkill() const
+{
+    return *skill;
 }
