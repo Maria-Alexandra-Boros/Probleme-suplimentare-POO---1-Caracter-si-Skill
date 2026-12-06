@@ -29,6 +29,9 @@ class Skill
 
     //operator>> de citire
     friend std::istream& operator>>(std::istream& in, Skill& s);
+
+    //operator<< de afisare
+    friend std::ostream& operator<<(std::ostream& out, const Skill& s);
 };
 
 #endif

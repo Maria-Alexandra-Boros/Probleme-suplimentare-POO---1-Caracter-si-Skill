@@ -72,7 +72,7 @@ const Skill& Caracter::getSkill() const
 }
 
 
-///Pentru citire, utilizatti operator», implementat ca functie friend
+///Pentru citire, utilizati operator», implementat ca functie friend
 
 std::istream& operator>>(std::istream& in, Caracter& caracter)
 {
@@ -92,4 +92,12 @@ std::istream& operator>>(std::istream& in, Caracter& caracter)
         *caracter.skill = skillCitit;
     }
     return in;
+}
+
+//Implementarea operatorului de afisare >>
+std::ostream& operator<<(std::ostream& out, const Caracter& c)
+{
+    out << "Caracter #" << c.id << ", atribute: " << c.atribute
+        << ", skill: " << *c.skill;     
+    return out;
 }

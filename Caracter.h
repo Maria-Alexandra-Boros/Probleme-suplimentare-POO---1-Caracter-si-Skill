@@ -30,7 +30,11 @@ class Caracter
 
     const Skill& getSkill() const;
 
+    //operator>> de citire
     friend std::istream& operator>>(std::istream& is, Caracter& caracter);
+
+    //operator<< de afisare
+    friend std::ostream& operator<<(std::ostream& out, const Caracter& c);
 };
 
 #endif

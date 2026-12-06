@@ -63,3 +63,10 @@ std::istream& operator>>(std::istream& in, Skill& s) {
     }
     return in;
 }
+
+//operator<< de afisare
+std::ostream& operator<<(std::ostream& out, const Skill& s)
+{
+    out << s.nume << " (nivel " << s.level << ")";
+    return out;
+}

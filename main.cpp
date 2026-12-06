@@ -9,6 +9,23 @@ void afiseazaInformatii(const char* caracter, const Caracter& c)
     cout<<caracter<<": id="<<c.getId()<<", atribute="<<c.getAtribute()<<", skill="<<c.getSkill().getNume()<<", nivel="<<c.getSkill().getLevel()<<"\n";
 }
 
+int deCateOriApareUnAtribute( const char* atr, int n, const Caracter* v)
+{
+    int cnt=0;
+
+    for(int i=0;i<n;i++)
+        if(strcmp(v[i].getSkill().getNume(),atr)==0)
+            cnt++;
+
+    cout<<"Skill-ul "<<atr<<" apare de "<<cnt<<" ori \n";
+
+    for (int i = 0; i < n; i++)
+        if (strcmp(v[i].getSkill().getNume(), atr) == 0)
+            cout << "  " << v[i] << "\n";
+
+    return cnt;
+}
+
 int main()
 {
     ///CERINTA 2 -- creare
@@ -47,6 +64,14 @@ int main()
     cout << "\nCaractere citite:\n";
     for (int i = 0; i < n; i++)
         afiseazaInformatii("caracter", v[i]);
+
+    ///CERINTA 4 -- de cate ori apare skill-ul x?
+
+    char skillCautat[32];
+    cout<<"Ce skill cauti?";
+    cin>>skillCautat;
+
+    deCateOriApareUnAtribute(skillCautat,n,v);
 
     delete[] v;
 
