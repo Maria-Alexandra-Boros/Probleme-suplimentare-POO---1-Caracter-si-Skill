@@ -12,7 +12,7 @@ class Skill
 
     public:
     //constructor
-        Skill(const char* nume, int level);
+        Skill(const char* nume = "necunoscut", int level = 0);
     // copie profunda
         Skill(const Skill& another); 
     //destructor
@@ -26,6 +26,9 @@ class Skill
     const char* getNume() const;
 
     int getLevel() const;
+
+    //operator>> de citire
+    friend std::istream& operator>>(std::istream& in, Skill& s);
 };
 
 #endif

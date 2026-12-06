@@ -48,3 +48,18 @@ int Skill::getLevel() const
 {
     return level;
 }
+
+//operator>> de citire
+std::istream& operator>>(std::istream& in, Skill& s) {
+    char buffer[256];
+    int levelCitit;
+
+    in >> buffer >> levelCitit;
+    if (in) {
+        delete[] s.nume;
+        s.nume = new char[strlen(buffer) + 1];
+        strcpy(s.nume, buffer);
+        s.level = levelCitit;
+    }
+    return in;
+}
